@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #6f7d91, #020617);
+}
+
+/* Player container */
+.player {
+  width: 300px;
+  background: rgba(34, 35, 41, 0.95);
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  color: #e5e7eb;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* Album Image */
+.album {
+  width: 180px;
+  height: 180px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #c2ced2;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.album img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.album:hover {
+  transform: scale(1.05);
+}
+
+/* Song info */
+h2 {
+  font-size: 1.3rem;
+}
+
+p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* Progress bar */
+.progress {
+  width: 100%;
+  height: 6px;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  width: 42%;
+  height: 100%;
+  background: #38bdf8;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #1e293b;
+  color: #38bdf8;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.play {
+  width: 55px;
+  height: 55px;
+  font-size: 1.4rem;
+  background: #38bdf8;
+  color: #020617;
+}
